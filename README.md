@@ -1,20 +1,33 @@
-### Olá! Eu sou Sérgio 
-- 🖥️ | Graduado em ciências da computação
-- 👨‍💻 | Desenvolvedor Full Stack 
-- 📖 | Mestrando em Engenharia de Sistemas
+# Sérgio Castro
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Sergio-Js" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
-  <img align="center" alt="Sergio-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Sergio-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Sergio-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Sergio-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
+**Engenheiro de IA.** Construo agentes com LLMs, sistemas RAG e as avaliações que mostram se eles funcionam.
 
-  ##
-  
-  <div> 
-  <a href="https://www.instagram.com/sergiocastro02/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:sergiohmcastro02@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank</a>
-  <a href="https://www.linkedin.com/in/sergio-castro-467a62210/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
+Moro em Recife e faço mestrado em Engenharia de Sistemas na Universidade de Pernambuco (UPE), onde pesquiso deep learning para séries temporais de alta frequência. Na ITNEXT, desenvolvi agentes de IA generativa para atendimento ao cliente e controle de estoque.
+
+## Projetos em destaque
+
+### [nba-scout](https://github.com/SergioCastro02/nba-scout)
+Assistente multiagente que responde perguntas sobre regras e estatísticas da NBA, com citações. Um roteador em LangGraph envia cada pergunta a um agente de RAG, a um agente de estatísticas ou aos dois. Tem API em FastAPI com streaming, avaliação automatizada e Terraform para AWS.
+
+`LangGraph` `RAG` `pgvector` `FastAPI` `LangSmith` `Terraform`
+
+### [nba-mcp-server](https://github.com/SergioCastro02/nba-mcp-server)
+Servidor MCP (Model Context Protocol) que dá a qualquer cliente de LLM compatível acesso a dados atuais da NBA, com 9 ferramentas, por stdio ou HTTP.
+
+`MCP` `Python` `GitHub Actions`
+
+### [nba-shot-quality-model](https://github.com/SergioCastro02/nba-shot-quality-model)
+Modelo que estima a probabilidade de acerto de um arremesso, a partir de cerca de 608 mil tentativas de três temporadas. AUC-ROC de 0,666 e Brier de 0,223 em 121.677 arremessos de teste.
+
+`XGBoost` `Optuna` `SHAP` `scikit-learn`
+
+## Com o que trabalho
+
+- **Agentes e LLMs:** LangGraph, LangChain, RAG, MCP, tool calling, Amazon Bedrock
+- **Avaliação:** métricas de recuperação, acurácia de roteamento, LLM como juiz, LangSmith
+- **Backend e nuvem:** Python, FastAPI, PostgreSQL, Docker, AWS, Terraform
+- **Machine learning e dados:** PyTorch, XGBoost, PySpark, SQL
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/sergiocastrohm) · [E-mail](mailto:sergiohmcastro02@gmail.com)
